@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Astrarion Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar_brand">
+        <span class="logo"
+          ><img
+            src="/astrarion-explorer/img/astrarion_logo.png"
+            alt=""
+            id="astrarionLogo"
+        /></span>
+        <div class="header">
+          <h1>Astrarion Explorer</h1>
+          <p class="muted">Utforsk regioner i Astrarion</p>
+        </div>
+      </div>
+      <button id="themeToggle" class="btn" aria-label="Bytt tema">
+        🌙 <span>Dark</span>
+      </button>
+    </header>
+    <main class="main">
+      <section class="controls">
+        <input
+          id="searchInput"
+          class="input"
+          type="search"
+          placeholder="Søk region..."
+        />
+      </section>
+      <section id="grid" class="grid" aria-label="Regioner">
+        <!--Cards rendres av JS-->
+      </section>
+    </main>
+    <!--Modal-->
+    <div
+      id="modalOverlay"
+      class="overlay hidden"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="modal" role="document">
+        <button id="modalClose" class="modal_close" aria-label="Lukk">X</button>
+        <h2 id="modalTitle"></h2>
+        <p id="modalTagline" class="muted"></p>
+        <div class="chips" id="modalChips"></div>
+        <div class="modal_content">
+          <p id="modalDescription"></p>
+          <h3>Kjente steder</h3>
+          <ul id="modalPlaces"></ul>
+          <h3>Faregrad</h3>
+          <div class="danger">
+            <span id="modalDangerText"></span>
+            <div class="danger_bar"><div id="modalDangerFill"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
