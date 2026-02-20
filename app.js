@@ -81,6 +81,10 @@ function openModal(regionId) {
   overlay.classList.remove("hidden");
   // fokus for tilgjengelighet
   modalClose.focus();
+
+  const focusableElements = modal.querySelectorAll(
+    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])',
+  );
 }
 
 function closeModal() {
