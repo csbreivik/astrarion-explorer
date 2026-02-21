@@ -22,19 +22,21 @@
           <p class="muted">Utforsk regioner i Astrarion</p>
         </div>
       </div>
-      <button id="themeToggle" class="btn" aria-label="Bytt tema">
-        🌙 <span>Dark</span>
-      </button>
+      <section id="search_toggle">
+        <section class="controls">
+          <input
+            id="searchInput"
+            class="input"
+            type="search"
+            placeholder="Søk region..."
+          />
+        </section>
+        <button id="themeToggle" class="btn" aria-label="Bytt tema">
+          🌙 <span>Dark</span>
+        </button>
+      </section>
     </header>
     <main class="main">
-      <section class="controls">
-        <input
-          id="searchInput"
-          class="input"
-          type="search"
-          placeholder="Søk region..."
-        />
-      </section>
       <section id="grid" class="grid" aria-label="Regioner">
         <!--Cards rendres av JS-->
       </section>
